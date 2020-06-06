@@ -9,6 +9,8 @@ Although it is a complete overkill, the app should use **Kubernetes for containe
 - [Tyk](https://tyk.io/)
 - [Ambassador](https://www.getambassador.io/)
 - [Gloo](https://docs.solo.io/gloo/latest/)
+- [KrakenD](https://www.krakend.io/)
+- [Gravitee](https://gravitee.io/)
 
 ## Sources
 - https://learnk8s.io/kubernetes-ingress-api-gateway
